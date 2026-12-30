@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PUBG MOBILE AI ASSISTANT</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: white;
+}
+
+header {
+  background: #191919;
+  padding: 22px;
+  border-bottom: 2px solid #ff7900;
+  text-align: center;
+}
+
+header h1 {
+  color: #ff7900;
+  font-size: 25px;
+}
+
+header p {
+  color: #aaa;
+  margin-top: 8px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+  background: #202020;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 13px;
+  border-radius: 6px;
+  background: #303030;
+  font-size: 13px;
+}
+
+nav a:hover {
+  background: #ff7900;
+  color: black;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 15px;
+  background: linear-gradient(135deg,#252525,#111);
+}
+
+.hero h2 {
+  color: #ff7900;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section-title {
+  color: #ff7900;
+  margin: 25px 0 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #202020;
+  border: 1px solid #393939;
+  border-radius: 12px;
+  padding: 22px;
+  min-height: 135px;
+}
+
+.card h3 {
+  color: #ff7900;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bbb;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tag {
+  display: inline-block;
+  background: #ff7900;
+  color: #111;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.chat {
+  background: #202020;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+#messages {
+  min-height: 65px;
+  color: #ddd;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.chat input {
+  width: 75%;
+  padding: 13px;
+  background: #303030;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 7px;
+}
+
+button {
+  padding: 13px 17px;
+  background: #ff7900;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+  margin-top: 30px;
+  border-top: 1px solid #333;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎮 PUBG MOBILE AI ASSISTANT</h1>
+  <p>Your PUBG MOBILE Information Hub</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#events">Events</a>
+  <a href="#updates">Updates</a>
+  <a href="#leaks">Leaks</a>
+  <a href="#skins">Skins</a>
+  <a href="#account">Account Help</a>
+  <a href="#chat">AI Chat</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>WELCOME TO PUBG INTELLIGENCE</h2>
+  <p>
+    Explore PUBG MOBILE events, updates, upcoming leaks,
+    skins, game information and account recovery guidance.
+  </p>
+</section>
+
+<main class="container">
+
+<h2 class="section-title" id="events">📅 EVENT CALENDAR</h2>
+<div class="cards">
+  <div class="card">
+    <h3>Upcoming Events</h3>
+    <p>Event dates and details will be added here after verification.</p>
+  </div>
+
+  <div class="card">
+    <h3>Active Events</h3>
+    <p>Explore currently active PUBG MOBILE events.</p>
+  </div>
+</div>
+
+<h2 class="section-title" id="updates">🔔 LATEST UPDATES</h2>
+<div class="cards">
+  <div class="card">
+    <h3>Next Game Update</h3>
+    <p>Official update dates and patch notes will appear here.</p>
+    <span class="tag">Awaiting Official News</span>
+  </div>
+</div>
+
+<h2 class="section-title" id="leaks">👀 UPCOMING LEAKS</h2>
+<div class="cards">
+  <div class="card">
+    <h3>Upcoming Leaks</h3>
+    <p>New skins, outfits, weapons and upcoming content.</p>
+    <span class="tag">Unconfirmed</span>
+  </div>
+</div>
+
+<h2 class="section-title" id="skins">🎁 SKINS & REWARDS</h2>
+<div class="cards">
+  <div class="card">
+    <h3>Ultimate & Gilt</h3>
+    <p>Explore outfits, gun skins and special rewards.</p>
+  </div>
+
+  <div class="card">
+    <h3>Lucky Drops</h3>
+    <p>Lucky Drop information and discount details.</p>
+  </div>
+</div>
+
+<h2 class="section-title" id="account">🔐 ACCOUNT RECOVERY HELP</h2>
+<div class="cards">
+  <div class="card">
+    <h3>Lost Account</h3>
+    <p>Guidance for recovering lost or inaccessible accounts.</p>
+  </div>
+
+  <div class="card">
+    <h3>Official Website Verification</h3>
+    <p>Learn to identify official PUBG MOBILE support websites and avoid fake recovery services.</p>
+  </div>
+</div>
+
+<h2 class="section-title" id="chat">🤖 PUBG AI CHAT ASSISTANT</h2>
+
+<div class="chat">
+  <div id="messages">
+    Welcome! Ask anything about PUBG MOBILE.
+    <br>
+    <small>AI connection will be added in a future development step.</small>
+  </div>
+
+  <input id="question" type="text"
+    placeholder="Ask about PUBG MOBILE...">
+
+  <button onclick="askQuestion()">Send</button>
+</div>
+
+</main>
+
+<footer>
+  <p>PUBG MOBILE AI ASSISTANT</p>
+  <p>Independent fan-made information project.</p>
+  <p>Not officially affiliated with PUBG MOBILE.</p>
+</footer>
+
+<script>
+function askQuestion() {
+  const input = document.getElementById("question");
+  const messages = document.getElementById("messages");
+
+  if (!input.value.trim()) return;
+
+  messages.innerHTML =
+    "<b>You:</b> " +
+    input.value.replace(/[&<>"']/g, function(c) {
+      return {
+        "&":"&amp;",
+        "<":"&lt;",
+        ">":"&gt;",
+        '"':"&quot;",
+        "'":"&#39;"
+      }[c];
+    }) +
+    "<br><br><b>PUBG AI:</b> AI connection is coming soon. This demo does not yet generate AI answers.";
+
+  input.value = "";
+}
+</script>
+
+</body>
+</html>
